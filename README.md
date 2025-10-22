@@ -1,4 +1,3 @@
-# flutter_reponsive_ui_app
 # Flutter-Responsive-UI-App
 
 This is a Flutter project designed to showcase and implement responsive user interfaces across various devices and screen sizes. The application leverages several powerful Flutter packages to ensure a seamless and adaptive user experience, whether on mobile, tablet, or desktop platforms.
@@ -43,10 +42,9 @@ Follow these instructions to get a copy of the project up and running on your lo
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/YourUsername/Flutter-Responsive-UI-App.git
+    git clone https://github.com/SedemHoggarOfficial/Flutter-Responsive-UI-App
     cd Flutter-Responsive-UI-App
     ```
-    *(Note: Replace `YourUsername` with your actual GitHub username if this is a personal repository, or adjust the URL if it's hosted elsewhere.)*
 
 2.  **Install Flutter dependencies:**
     ```bash
