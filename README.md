@@ -27,6 +27,12 @@ This application is built with a strong focus on responsiveness and adaptability
 
 You can find screenshots demonstrating the application's responsive design across different device sizes in the `assets/screenshots` directory. These visuals highlight how the UI adapts to various screen dimensions.
 
+<img src="assets/screenshots/login-mobile.png" width="250">
+<img src="assets/screenshots/login-tablet.png" width="250">
+<img src="assets/screenshots/login-desktop.png" width="250">
+<img src="assets/screenshots/login3-desktop.png" width="250">
+<img src="assets/screenshots/normal-desktop.png" width="250">
+
 
 
 ## Getting Started
