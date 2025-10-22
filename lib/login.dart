@@ -99,10 +99,6 @@ class _LoginPageOneState extends State<LoginPageOne>
     );
   }
 
-  // 1️⃣ First, define your enum above the class:
-
-
-// 2️⃣ Then define this method inside your State class:
 Widget _buildBackButton(BackButtonShape shape) {
   return Positioned(
     bottom: 30,
@@ -128,7 +124,7 @@ Widget _buildBackButton(BackButtonShape shape) {
             ),
             boxShadow: [
               BoxShadow(
-                color: Colors.black.withOpacity(0.25),
+                color: Colors.black.withValues(alpha: 0.25),
                 blurRadius: 10,
                 offset: const Offset(0, 4),
               ),
